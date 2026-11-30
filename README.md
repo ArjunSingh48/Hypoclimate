@@ -273,7 +273,7 @@ trend_50y, summary, meta { queried_at, mode, assumptions_version, errors }
 
 ## 🧪 Tests
 
-`python3 -m pytest -q` runs 47 automatic tests. 16 of them replay the real answers the federal services gave on 26.11.2026 for 8 addresses across 5 cantons (`tests/fixtures/`), so the address matching, the building and roof matching and the scores are checked against real data, not invented data. Tests never use the internet. They also check that the Bern example gives exactly the figures from our mockup, that the advisor report shows the mockup content and lists missing data instead of hiding it, that one failing data source does not break the rest, and that the reports and the portfolio summary are built correctly.
+`python3 -m pytest -q` runs 47 automatic tests. 16 of them replay the real answers the federal services gave on 26.11.2026 for 8 addresses across 4 cantons (`tests/fixtures/`), so the address matching, the building and roof matching and the scores are checked against real data, not invented data. Tests never use the internet. They also check that the Bern example gives exactly the figures from our mockup, that the advisor report shows the mockup content and lists missing data instead of hiding it, that one failing data source does not break the rest, and that the reports and the portfolio summary are built correctly.
 
 The **disaster test** (`data/disaster_tests.csv`) checks real places: the Matte quarter in Bern (Aare flood 2005) must be flagged, a hillside control address must come back clean.
 
