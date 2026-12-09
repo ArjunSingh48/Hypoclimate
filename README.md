@@ -1,4 +1,4 @@
-<h1 align="center">🏠🌦️ HypoClimate</h1>
+<h1 align="center">HypoClimate</h1>
 
 <p align="center">
   <b>Climate risk of any Swiss address, in CHF, for mortgages.</b><br>
@@ -20,21 +20,21 @@
 
 <a id="about"></a>
 
-## 🌍 What is HypoClimate?
+## What is HypoClimate?
 
 A user types in a Swiss address. HypoClimate asks several federal data sources about that spot and shows, in one view:
 
-- 🌊 **Natural hazards today**: river flooding, surface runoff after heavy rain, hail, storm, rockfall and avalanches
-- 🏢 **The building**: age, flats and heating system from the federal building register, plus roof solar potential
-- 🔥 **Transition risk**: how exposed the building is to the move away from oil and gas heating
-- 📈 **The 50-year trend**: how heavy rain changes if warming rises
-- 💰 **What it means in CHF**: value discount in a flood zone, loan-to-value, CO₂ levy, heat-pump cost, solar income
+- **Natural hazards today**: river flooding, surface runoff after heavy rain, hail, storm, rockfall and avalanches
+- **The building**: age, flats and heating system from the federal building register, plus roof solar potential
+- **Transition risk**: how exposed the building is to the move away from oil and gas heating
+- **The 50-year trend**: how heavy rain changes if warming rises
+- **What it means in CHF**: value discount in a flood zone, loan-to-value, CO₂ levy, heat-pump cost, solar income
 
 **Why now:** FINMA Circular 2026/1 "Nature-related financial risks" requires banks to assess climate risks in their mortgage books. In Switzerland, physical damage to buildings is mostly covered by mandatory building insurance, so the real risks for banks and owners are **lost property value, transition costs and uninsured costs**. HypoClimate focuses on exactly these.
 
 <a id="architecture"></a>
 
-## 🏗️ Architecture
+## Architecture
 
 One Python engine does all the work. The screens, the web API and the command-line tools only call that engine and show its **one JSON answer**, so every number is calculated in one place.
 
@@ -112,7 +112,7 @@ flowchart LR
 
 </details>
 
-### 📁 Folders
+### Folders
 
 | Folder | Branch | What is inside |
 |---|---|---|
@@ -123,7 +123,7 @@ flowchart LR
 
 There is **no database**: every check asks geo.admin.ch live, and nothing about a client is stored.
 
-### 🔄 What happens when an advisor checks an address
+### What happens when an advisor checks an address
 
 ```mermaid
 sequenceDiagram
@@ -155,7 +155,7 @@ The seven hazard layers are asked **separately and at the same time**. If one la
 
 <a id="data"></a>
 
-## 🗺️ Data sources
+## Data sources
 
 All data is official, free and covers all of Switzerland (geo.admin.ch, open government data).
 
@@ -174,7 +174,7 @@ All data is official, free and covers all of Switzerland (geo.admin.ch, open gov
 
 <a id="screens"></a>
 
-## 🖥️ Screens
+## Screens
 
 | Screen | For | What it shows |
 |---|---|---|
@@ -317,7 +317,7 @@ hypoclimate/
 
 <a id="credits"></a>
 
-## 🙏 Data
+## Data
 
 Built on open government data from [geo.admin.ch](https://www.geo.admin.ch): swisstopo, the Federal Office for the Environment (FOEN), MeteoSwiss, the Federal Statistical Office (FSO) and the Swiss Federal Office of Energy (SFOE).
 
